@@ -15,7 +15,7 @@
         <item name="android:switchStyle">@style/AhmedLauncher.Switch</item>
         <item name="switchStyle">@style/AhmedLauncher.Switch</item>
         <item name="buttonStyle">@style/AhmedLauncher.Button</item>
-        <item name="android:buttonStyleToggle">@style/MojoLauncher.Button.Toggle</item>
+        <item name="android:buttonStyleToggle">@style/AhmedLauncher.Button.Toggle</item>
     </style>
 
     <style name="AhmedLauncher.AppTheme" parent="AhmedLauncher"/>
